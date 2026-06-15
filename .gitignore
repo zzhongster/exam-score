@@ -1,0 +1,19 @@
+node_modules
+dist
+dist-ssr
+*.local
+
+# 抓取的原始素材（全科试卷扫描，版权+体积，仅本地存档）
+_source/
+
+# 编辑器 / 系统
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# 日志
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*

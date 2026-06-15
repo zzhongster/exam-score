@@ -1,0 +1,31 @@
+/* 设计令牌（CLAUDE.md §7.4）。视觉身份 = "数字化的批改答题卡"：
+   白纸卡片 + 阅卷红绿 + 青色强调。把张扬留给实时分条，其余克制。 */
+:root {
+  --paper: #f7f8fa;
+  --card: #ffffff;
+  --ink: #0f172a;
+  --ink-soft: #64748b;
+  --line: #e6e9ef;
+  --right: #15803d; /* 阅卷绿 */
+  --right-bg: #eaf7ef; /* 选对/判对的浅绿底 */
+  --wrong: #dc2626; /* 阅卷红 */
+  --wrong-bg: #fcecec; /* 选错/判错的浅红底 */
+  --accent: #0e9488; /* 化学青 */
+  --accent-2: #0891b2; /* 进度条渐变终点 */
+}
+
+/* 数字用等宽，分数跳动时不抖动 */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* prefers-reduced-motion 时关动画（§7.5） */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
